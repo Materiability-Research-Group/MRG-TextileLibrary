@@ -11,7 +11,7 @@ The app downloads the two files on every start and on **Reload** in the inspecto
 
 ## Adding or changing an entry
 
-Open a pull request against `main`. Once it is merged, everyone has it on their next start or Reload (GitHub's raw file cache can take up to about five minutes).
+Open a pull request against `main`. Once it is merged, everyone has it on their next start or Reload.
 
 - **Keep ids stable.** Saved scenarios refer to an entry by its `id`; renaming one breaks them. A new entry gets a new, unique id.
 - The quickest way to a new entry: make it in the app (Library › New or Duplicate), then copy it from your own file (`Bibliothek/textilien.json` or `materialien.json` in the app's data folder, “Show in Finder” in the library) into the file here.
