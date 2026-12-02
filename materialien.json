@@ -1,0 +1,489 @@
+{
+  "format": "textile-simulation/materialien/1",
+  "materials": [
+    {
+      "colors": [
+        {
+          "hex": "#161616",
+          "name": "Schwarz"
+        },
+        {
+          "hex": "#F3F3F1",
+          "name": "Weiß"
+        },
+        {
+          "hex": "#ff4013",
+          "name": "Red"
+        }
+      ],
+      "id": "polymaker-polyflex-tpu95",
+      "match": [
+        "PolyFlex TPU95",
+        "Polymaker PolyFlex TPU95",
+        "PolyFlex",
+        "TPU95"
+      ],
+      "meta": {
+        "artikel": "PolyFlex™ TPU95",
+        "hersteller": "Polymaker",
+        "hinweis": "Shore 95A. E-Modul aus Shore 95A geschätzt (Gent: 44 MPa) — das Blatt nennt nur den 100-%-Modul 9,4 ± 0,3 MPa (Sekante bei 100 % Dehnung, X-Y, ASTM D638). Zugfestigkeit 29,0 ± 2,8 MPa, Bruchdehnung 330 %. Dichte 1,20–1,24 g/cm³. Druck laut Blatt 210–230 °C, Bett 25–60 °C, 20–40 mm/s, Lüfter an, Extrusionsfaktor +0,05; trocknen 70 °C, 12 h. Tg, Haftung und Schrumpf nicht im Blatt (Schätzwerte).",
+        "name": "PolyFlex TPU95",
+        "quelle": "Datenblatt Polymaker PolyFlex TPU95 PIS V1.1"
+      },
+      "print": {
+        "bedTemp": 40,
+        "fan": 1,
+        "filamentDiameter": 1.75,
+        "layerHeight": 0.2,
+        "lineWidth": 0.45,
+        "nozzleDiameter": 0.4,
+        "nozzleTemp": 220,
+        "speed": 30
+      },
+      "spec": {
+        "activationShrink": 0,
+        "adhesion": 1.5,
+        "density": 1.22,
+        "feedstock": "filament",
+        "glassTransition": -25,
+        "hotModulusFactor": 1,
+        "modulus": 40,
+        "name": "PolyFlex TPU95",
+        "poisson": 0.48,
+        "referenceTemp": 220,
+        "shrink": 0.008,
+        "yieldStrength": 0
+      }
+    },
+    {
+      "colors": [
+        {
+          "hex": "#1F5FD1",
+          "name": "Blau"
+        }
+      ],
+      "id": "bambu-tpu-for-ams",
+      "match": [
+        "TPU for AMS",
+        "Bambu TPU for AMS",
+        "TPU-AMS",
+        "TPU 68D"
+      ],
+      "meta": {
+        "artikel": "TPU for AMS",
+        "hersteller": "Bambu Lab",
+        "hinweis": "Shore 68D — deutlich härter als 95A. E-Modul X-Y 1190 MPa, Z 600 MPa; Zugfestigkeit X-Y 22,4 MPa, Z 11,2 MPa; Bruchdehnung X-Y > 650 %, Z 31 % (ISO 527, Prüfkörper bei 70 °C getempert). Dichte 1,26 g/cm³, Schmelze 183 °C, Wasseraufnahme 1,2 %. Druck laut Blatt 220–240 °C, Bett 30–35 °C, Lüfter an, < 250 mm/s (Prüfkörper 230 °C, 130 mm/s); trocknen 70 °C, 8 h. Tg nicht angegeben; Haftung und Schrumpf Schätzwerte.",
+        "name": "TPU for AMS",
+        "quelle": "Bambu Lab Technical Data Sheet V1.0"
+      },
+      "print": {
+        "bedTemp": 35,
+        "fan": 1,
+        "filamentDiameter": 1.75,
+        "layerHeight": 0.2,
+        "lineWidth": 0.45,
+        "nozzleDiameter": 0.4,
+        "nozzleTemp": 230,
+        "speed": 40
+      },
+      "spec": {
+        "activationShrink": 0,
+        "adhesion": 1.2,
+        "density": 1.26,
+        "feedstock": "filament",
+        "glassTransition": -20,
+        "hotModulusFactor": 1,
+        "modulus": 1190,
+        "name": "TPU for AMS",
+        "poisson": 0.45,
+        "referenceTemp": 230,
+        "shrink": 0.006,
+        "yieldStrength": 0
+      }
+    },
+    {
+      "colors": [
+        {
+          "hex": "#F2F1EC",
+          "name": "Weiß"
+        }
+      ],
+      "id": "esun-elastic",
+      "match": [
+        "eLastic",
+        "eSUN eLastic",
+        "TPE 83A"
+      ],
+      "meta": {
+        "artikel": "eLastic (TPE 83A)",
+        "hersteller": "eSUN",
+        "hinweis": "TPE, Shore 83A, weicher als TPU 95A. E-Modul aus Shore 83A geschätzt (Gent: 11 MPa). Zugfestigkeit 32 MPa, Bruchdehnung 420 % (GB/T 1040, spritzgegossene Prüfkörper). Dichte 1,14 g/cm³. Druck laut Blatt 220–250 °C, Bett 45–60 °C, Lüfter 100 %, 20–50 mm/s, kurzer Direktextruder; trocknen 55 °C > 4 h. Tg, Haftung und Schrumpf Schätzwerte.",
+        "name": "eLastic",
+        "quelle": "eSUN Technical Data Sheet V4.0 (Nov. 2021)"
+      },
+      "print": {
+        "bedTemp": 50,
+        "fan": 1,
+        "filamentDiameter": 1.75,
+        "layerHeight": 0.2,
+        "lineWidth": 0.45,
+        "nozzleDiameter": 0.4,
+        "nozzleTemp": 230,
+        "speed": 25
+      },
+      "spec": {
+        "activationShrink": 0,
+        "adhesion": 2,
+        "density": 1.14,
+        "feedstock": "filament",
+        "glassTransition": -40,
+        "hotModulusFactor": 1,
+        "modulus": 11.4,
+        "name": "eLastic",
+        "poisson": 0.49,
+        "referenceTemp": 230,
+        "shrink": 0.01,
+        "yieldStrength": 0
+      }
+    },
+    {
+      "colors": [
+        {
+          "hex": "#FC0330",
+          "name": "Rot"
+        }
+      ],
+      "id": "pla-thermochrom-rot",
+      "match": [
+        "PLA Thermochrom",
+        "Thermochrom",
+        "Thermochromic PLA"
+      ],
+      "meta": {
+        "hinweis": "Wechselt bei Körperwärme von Rot zu milchig Weiß/Beige (dargestellt: Rot, #FC0330). E-Modul 3600 MPa, Zugfestigkeit 60 MPa (ASTM D882), Dichte 1,24 g/cm³, Erweichung 55–60 °C, Schmelze 145–160 °C, MFI 6 g/10 min (210 °C / 2,16 kg), Feuchtigkeitsaufnahme max. 0,3 %. Druckempfehlung nicht im Blatt: Standard-PLA. Haftung und Schrumpf Schätzwerte.",
+        "name": "PLA Thermochrom",
+        "quelle": "Datenblatt (Screenshot, Hersteller nicht angegeben)"
+      },
+      "print": {
+        "bedTemp": 55,
+        "fan": 1,
+        "filamentDiameter": 1.75,
+        "layerHeight": 0.2,
+        "lineWidth": 0.45,
+        "nozzleDiameter": 0.4,
+        "nozzleTemp": 210,
+        "speed": 30
+      },
+      "spec": {
+        "activationShrink": 0.12,
+        "adhesion": 0.4,
+        "density": 1.24,
+        "feedstock": "filament",
+        "glassTransition": 57,
+        "hotModulusFactor": 0.01,
+        "modulus": 3600,
+        "name": "PLA Thermochrom",
+        "poisson": 0.36,
+        "referenceTemp": 210,
+        "shrink": 0.003,
+        "yieldStrength": 60
+      }
+    },
+    {
+      "colors": [],
+      "id": "smartmaterials-flex-98a-pellets",
+      "match": [
+        "FLEX 98A",
+        "Flex98A",
+        "PelletSmart Flex",
+        "TPU 98A"
+      ],
+      "meta": {
+        "artikel": "PelletSmart FLEX 98A (TPU)",
+        "hersteller": "Smart Materials 3D",
+        "hinweis": "TPU-Granulat, Shore 98A. Das Blatt nennt keine Mechanik: E-Modul aus Shore 98A geschätzt (Gent ≈ 110 MPa, so nah an 100A unsicher), Dichte als TPU-üblich 1,21 g/cm³ angenommen. Extruder alle Zonen 185–195 °C, Bett 60–70 °C, 20–30 mm/s, Schichthöhe max. 0,5 × Düse. Vorher 70–80 °C 4 h entfeuchten; nach dem Druck Bett in Stufen von 15–20 °C alle 10 min abkühlen. Haftung und Schrumpf Schätzwerte.",
+        "name": "FLEX 98A",
+        "quelle": "LSAM Printing Guide FLEX 98A v1.1 (22.01.2024)"
+      },
+      "print": {
+        "bedTemp": 65,
+        "fan": 0.5,
+        "layerHeight": 0.5,
+        "lineWidth": 1.2,
+        "nozzleDiameter": 1,
+        "nozzleTemp": 190,
+        "pelletVolumePerE": 1,
+        "speed": 25
+      },
+      "spec": {
+        "activationShrink": 0,
+        "adhesion": 1.3,
+        "density": 1.21,
+        "feedstock": "pellets",
+        "glassTransition": -20,
+        "hotModulusFactor": 1,
+        "modulus": 100,
+        "name": "FLEX 98A",
+        "poisson": 0.47,
+        "referenceTemp": 190,
+        "shrink": 0.008,
+        "yieldStrength": 0
+      }
+    },
+    {
+      "colors": [
+        {
+          "hex": "#F1ECDF",
+          "name": "Ivory White"
+        },
+        {
+          "hex": "#141414",
+          "name": "True Black"
+        },
+        {
+          "hex": "#E2CC1A",
+          "name": "Orinoco (Gelb)"
+        },
+        {
+          "hex": "#D62C2C",
+          "name": "Ruby (Rot)"
+        },
+        {
+          "hex": "#3E9A3A",
+          "name": "Caribbean (Grün)"
+        },
+        {
+          "hex": "#1E8FC0",
+          "name": "Sapphire (Blau)"
+        }
+      ],
+      "id": "smartfil-flex-tpu93a-pellets",
+      "match": [
+        "Smartfil Flex",
+        "TPU 93A",
+        "Flex 93A",
+        "TPU93A"
+      ],
+      "meta": {
+        "artikel": "Smartfil Flex 93A, als Granulat",
+        "hersteller": "Smart Materials 3D",
+        "hinweis": "TPU, Shore 93A. Datenblatt ist das des Filaments, das Granulat ist dasselbe Material. E-Modul aus Shore 93A geschätzt (Gent ≈ 31 MPa). Dichte 1,21 g/cm³ (ISO 1183), Zugfestigkeit 40 MPa (ISO 37), Abrieb 35 mm³ (ISO 4649). Filament-Druck: 225 ± 10 °C, Bett 0–60 °C, Lüfter 100 %, 35 mm/s, Schicht 0,2 mm, Retraktion aus. Für den Granulatextruder ggf. anpassen. Haftung und Schrumpf Schätzwerte.",
+        "name": "Smartfil FLEX TPU 93A",
+        "quelle": "TDS Smartfil Flex (Filament) — gleiches Material als Granulat"
+      },
+      "print": {
+        "bedTemp": 40,
+        "fan": 1,
+        "layerHeight": 0.5,
+        "lineWidth": 1.2,
+        "nozzleDiameter": 1,
+        "nozzleTemp": 225,
+        "pelletVolumePerE": 1,
+        "speed": 25
+      },
+      "spec": {
+        "activationShrink": 0,
+        "adhesion": 1.6,
+        "density": 1.21,
+        "feedstock": "pellets",
+        "glassTransition": -30,
+        "hotModulusFactor": 1,
+        "modulus": 31,
+        "name": "Smartfil FLEX TPU 93A",
+        "poisson": 0.48,
+        "referenceTemp": 225,
+        "shrink": 0.009,
+        "yieldStrength": 0
+      }
+    },
+    {
+      "colors": [
+        {
+          "hex": "#CDBB98",
+          "name": "Natur"
+        }
+      ],
+      "id": "upm-formi-3d-20-19-pellets",
+      "match": [
+        "Formi 3D 20/19",
+        "Formi 20/19",
+        "UPM Formi 20"
+      ],
+      "meta": {
+        "artikel": "Formi 3D 20/19 (20 % Cellulosefaser, PLA)",
+        "hersteller": "UPM Biofore",
+        "hinweis": "Cellulosefaser-gefülltes PLA für FGF, 20 % Faser. Dichte 1,2 g/cm³, Zugfestigkeit 39 MPa, Zug-E-Modul 3600 MPa, Bruchdehnung 4 % (ISO 527, spritzgegossen), Charpy 20 kJ/m², Schmelze 140–180 °C, Tg 65 °C, MFI 16 (190 °C/10 kg). Max. Verarbeitungstemperatur 200 °C; vorher min. 3 h bei 80 °C trocknen. Spröde: Zugfestigkeit als Warnschwelle. Haftung und Schrumpf Schätzwerte.",
+        "name": "UPM Formi 3D 20/19",
+        "quelle": "UPM Formi 3D Technical Specification (21.10.2019)"
+      },
+      "print": {
+        "bedTemp": 55,
+        "fan": 1,
+        "layerHeight": 0.5,
+        "lineWidth": 1.2,
+        "nozzleDiameter": 1,
+        "nozzleTemp": 190,
+        "pelletVolumePerE": 1,
+        "speed": 25
+      },
+      "spec": {
+        "activationShrink": 0.08,
+        "adhesion": 0.45,
+        "density": 1.2,
+        "feedstock": "pellets",
+        "glassTransition": 65,
+        "hotModulusFactor": 0.02,
+        "modulus": 3600,
+        "name": "UPM Formi 3D 20/19",
+        "poisson": 0.36,
+        "referenceTemp": 190,
+        "shrink": 0.003,
+        "yieldStrength": 39
+      }
+    },
+    {
+      "colors": [
+        {
+          "hex": "#C8B48C",
+          "name": "Natur"
+        }
+      ],
+      "id": "upm-formi-3d-40-pellets",
+      "match": [
+        "Formi 3D 40",
+        "Formi 40",
+        "UPM Formi 40"
+      ],
+      "meta": {
+        "artikel": "Formi 3D 40 (40 % Cellulosefaser, PLA)",
+        "hersteller": "UPM Biofore",
+        "hinweis": "Cellulosefaser-gefülltes PLA für FGF, 40 % Faser. Dichte 1,2 g/cm³, Zugfestigkeit 48 MPa, Zug-E-Modul 5400 MPa, Bruchdehnung 2 % (ISO 527, spritzgegossen), Charpy 14 kJ/m², Schmelze 135–180 °C, Tg 60 °C, MFI 7 (190 °C/10 kg). Max. 200 °C; min. 3 h bei 80 °C trocknen. Laut Hersteller mit < 25 % mit reinem PLA mischbar. Spröde: Zugfestigkeit als Warnschwelle. Haftung und Schrumpf Schätzwerte.",
+        "name": "UPM Formi 3D 40",
+        "quelle": "UPM Formi 3D Technical Specification (21.10.2019)"
+      },
+      "print": {
+        "bedTemp": 55,
+        "fan": 1,
+        "layerHeight": 0.5,
+        "lineWidth": 1.2,
+        "nozzleDiameter": 1,
+        "nozzleTemp": 190,
+        "pelletVolumePerE": 1,
+        "speed": 25
+      },
+      "spec": {
+        "activationShrink": 0.06,
+        "adhesion": 0.4,
+        "density": 1.2,
+        "feedstock": "pellets",
+        "glassTransition": 60,
+        "hotModulusFactor": 0.03,
+        "modulus": 5400,
+        "name": "UPM Formi 3D 40",
+        "poisson": 0.35,
+        "referenceTemp": 190,
+        "shrink": 0.0025,
+        "yieldStrength": 48
+      }
+    },
+    {
+      "colors": [
+        {
+          "hex": "#D8C6A2",
+          "name": "Nordic Birch"
+        },
+        {
+          "hex": "#ECEBE6",
+          "name": "Arctic White"
+        },
+        {
+          "hex": "#1C1C1C",
+          "name": "Iconic Black"
+        }
+      ],
+      "id": "kcl-formi-3d-plar14-pellets",
+      "match": [
+        "PLAr14",
+        "Formi PLAr14",
+        "KCL Formi",
+        "HHPLAr14"
+      ],
+      "meta": {
+        "artikel": "Formi® 3D PLAr14 (14 % Cellulosefaser)",
+        "hersteller": "KCL",
+        "hinweis": "Biokomposit aus PLA mit 14 % wiederverwerteter Cellulosefaser, für großformatigen Druck. Dichte 1,21 g/cm³, Zugfestigkeit 45 MPa, Zug-E-Modul 3800 MPa (ISO 527, spritzgegossen), Schmelze 135–180 °C, Tg 60 °C. Max. 200 °C; über Nacht bei 50–55 °C trocknen, UV-geschützt und unter 50 °C lagern. Auch mit High-Heat-PLA-Basis erhältlich. Zugfestigkeit als Warnschwelle; Haftung und Schrumpf Schätzwerte.",
+        "name": "KCL Formi 3D PLAr14",
+        "quelle": "KCL Product Data Sheet Formi 3D PLAr14"
+      },
+      "print": {
+        "bedTemp": 55,
+        "fan": 1,
+        "layerHeight": 0.5,
+        "lineWidth": 1.2,
+        "nozzleDiameter": 1,
+        "nozzleTemp": 190,
+        "pelletVolumePerE": 1,
+        "speed": 25
+      },
+      "spec": {
+        "activationShrink": 0.1,
+        "adhesion": 0.45,
+        "density": 1.21,
+        "feedstock": "pellets",
+        "glassTransition": 60,
+        "hotModulusFactor": 0.02,
+        "modulus": 3800,
+        "name": "KCL Formi 3D PLAr14",
+        "poisson": 0.36,
+        "referenceTemp": 190,
+        "shrink": 0.003,
+        "yieldStrength": 45
+      }
+    },
+    {
+      "colors": [
+        {
+          "hex": "#5A6B2E",
+          "name": "Grün (Muster)"
+        }
+      ],
+      "id": "mcpp-fgf-recycled-pla-matt-pellets",
+      "match": [
+        "Recycled PLA Matt",
+        "FGF Recycled PLA",
+        "PLA Matt"
+      ],
+      "meta": {
+        "artikel": "FGF Recycled PLA MATT",
+        "hersteller": "MCPP (Mitsubishi Chemical)",
+        "hinweis": "Recyceltes PLA mit Mattierung, leicht abrasiv: gehärtete Düse. Dichte 1,38 g/cm³, MFR 32,3 g/10 min (200 °C/5 kg), Streckspannung 47 MPa, Bruchspannung 50 MPa, Dehnung bei Streckgrenze 2,2 %, Zug-E-Modul 5750 MPa (ISO 527), Charpy gekerbt 1,9 kJ/m², Vicat 58 °C, Formschwindung 0,09 %. Zonen 180/190/200 ± 20 °C, Masse 209 °C, Düse 210 ± 20 °C; 6 h bei 50 °C trocknen (< 250 ppm). Farben auf Anfrage. Haftung und Schrumpf Schätzwerte.",
+        "name": "FGF Recycled PLA Matt",
+        "quelle": "MCPP Datenblatt FGF Recycled PLA Matt (10.11.2020)"
+      },
+      "print": {
+        "bedTemp": 55,
+        "fan": 1,
+        "layerHeight": 0.5,
+        "lineWidth": 1.2,
+        "nozzleDiameter": 1,
+        "nozzleTemp": 210,
+        "pelletVolumePerE": 1,
+        "speed": 25
+      },
+      "spec": {
+        "activationShrink": 0.1,
+        "adhesion": 0.4,
+        "density": 1.38,
+        "feedstock": "pellets",
+        "glassTransition": 58,
+        "hotModulusFactor": 0.02,
+        "modulus": 5750,
+        "name": "FGF Recycled PLA Matt",
+        "poisson": 0.36,
+        "referenceTemp": 210,
+        "shrink": 0.002,
+        "yieldStrength": 47
+      }
+    }
+  ]
+}
